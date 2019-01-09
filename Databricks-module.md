@@ -18,38 +18,64 @@ Learners, at the end of this training will learn to access, handle, manipulate a
      Level        : Beginner
 
 
-|Day | Agenda	|Topics|	Duration|
-|---|---|--|---|
-|Day 1	|Introduction to Hadoop/Hive |1.	What is Hive?                 |   60 min.|
-|       |            |            2.Features of Hive. |     |
-|       |            |     3.	Architecture of Hive  |     |
- |       |            |    4.	 Working of Hive    |      |
- |Day 2	|HIVE Installation | 1. Verifying JAVA Installation | 120 min.|
-|       |            |     2.Verifying Hadoop Installation |     |
-|       |            |     3.Downloading & Installing Hive |     |
- |       |            |    4.Configuring Hive with Hadoop  |      |
- |       |            |    5.Configuring metastore for Hive  |      |
- |       |            |    6.Verifying Hive Installation  |      |
- |Day 3	|HIVE Basics | 1.Primitive Datatypes, Collections_Arrays_maps, Structs & Unions | 90 min.|
-|       |            |     2.Create & Drop Database |     |
-|       |            |     3.Create & DropTable Statement |     |
- |       |            |    4.Load Data Statement |      |
- |       |            |    5.Rename To... Statement  |      |
- |       |            |    6.Add Columns Statement  |      |
-|         |          | 7. Replace Statement|    |
- |Day 4	|BUILt-IN OPERATORS | 1.Relational Operators | 120 min.|
-|       |            |     2.Arithmetic Operators |     |
-|       |            |     3.Logical Operators |     |
- |       |            |    4.Complex Operators|      |
- |	|BUILt-IN FUNCTIONS| 5.Aggregate Functions |  |
-|       |            |     6.Assignment |     |
-|Day 5	|Partitioning & Bucketing| 1.Adding a Partition | 90 min.|
-|       |            |     2.Renaming a Partition |     |
-|       |            |     3.Dropping a Partition|     |
- |       |            |    4.Introducing Bucketing|      |
-|       |           |5. The advantages of bucketing|   |
-|Day 6	|Summary| 1.Q & A | 60 min.|
-|       |            |     2.Assignment|     |
+|Day | Topics|	Duration|
+|---|----|---|
+|Day 1	|  Introduction to Databricks                         |   2 hrs|
+|       |   Databricks login:                                 |        |
+|       |   1. Sign up for Azure free Trial                   |        |
+|       |   2.Create an Azure Databricks workspace            |        |
+|       |   3. Launch the workspace                           |        | 
+|       |   4. Introduction to Databricks UI                  |        | 
+|       |       |                   |
+|       |   Assignment-1 : Create your Own Azure Account      |        | 
+|       |   Assignment-2 : Launch Azure Databricks workspace  |        | 
+|Day 2	|  Clusters:                                          |   2 hrs|
+|       |   1. Display clusters                   |        |
+|       |   2. Create a cluster           |        |
+|       |   3. Clone a Cluster            |        | 
+|       |   4. Edit a Cluster                |        | 
+|       |   5. Start a Cluster                |        | 
+|       |   6. Pin a Cluster  |        | 
+|       |   7. Delete a Cluster               |        | 
+|       |   8. Cluster Event Log                |        | 
+|       |   9. Cluster Configurations                |        | 
+|       |   10. High Concurrency Clusters                |        | 
+|       |   11. Python Clusters               |        | 
+|       |   12. Cluster Access Control             |        | 
+|       |   13.Metrics             |        | 
+|       |   14. Cluster Driver Logs                |        | 
+|       |   15. Cluster Information in the Spark UI                |        | 
+|       |   16. Clusters and Libraries              |        | 
+|       |   17. Clusters and Notebooks                |        | 
+|       |       |                   |
+|       |   Assignment-1 : Create cluster for Spark Databricks Runtime with different Version      |        | 
+|       |   Assignment-2 : Create cluster for Spark Databricks Runtime with different Python Version  |        |
+|      |   Assignment-3 : Set the user specific access to Cluster creation  |        |
+|      |   Assignment-4 : Set cluster Autoscaling   |        |
+|      |   Assignment-5 : Set Spark configuration to cluster    |        |
+|Day 3	| Workspace:                                          |   2 hrs|
+|       |   1. Folders                   |        |
+|       |   2. Object          |        |
+|       |   3. Search the Workspace            |        | 
+|       |  Notebooks:             |        | 
+|       |   1. Managing Notebooks                |        | 
+|       |   2. Using Notebooks  |        | 
+|       |   3. Notebook Workflows               |        | 
+|       |   4. Dashboards                |        | 
+|       |   5. widgets               |        | 
+|       |       |                   |
+|       |   Assignment-1 : Create your folder in workspace and create various notebook for diff. options      |        | 
+|       |   Assignment-2 : Create notebook for ‘Hello World’ python code and run. |        |
+|Day 4	| Accessing data:                                          |   2 hrs|
+|       |   1. Import data                   |        |
+|       |   2. Load data          |        |
+|       |   3. Download to driver            |        | 
+|       |   4. Edit data               |        | 
+|       |   5. Delete data  |        | 
+|       |   6. DBFS (Databricks File System)               |        | 
+|       |       |                   |
+|       |   Assignment-1 : Write sample code to read given  file      |        | 
+|       |   Assignment-2 : Write code to Update/delete the given file data  |        |
 
 
 
