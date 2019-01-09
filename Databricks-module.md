@@ -1,19 +1,41 @@
 ## **ABOUT THIS COURSE**
 
-Comprehensive course on apache hive provides knowledge about the hadoop analytic tool in order to analyze humongous data and hiding the complexity of mapreduce programs.
-Learners, at the end of this training will learn to access, handle, manipulate and analyze large data sets present in the hadoop cluster. They will be able to solve real case studies and work on projects with live data. Writing hiveql statements for the same as you write mapreduce program and writing udfs in order to solve the complex problems will be easy after this course completion.
+Databricks is an organization and big data processing platform founded by the creators of Apache Spark.
+Azure Databricks is an Apache Spark-based analytics platform optimized for the Microsoft Azure cloud services platform.
+Databricks is integrated with Azure to provide one-click setup, streamlined workflows, and an interactive workspace that enables collaboration between data scientists, data engineers, and business analysts.
+
+## **What are the prerequisites for this Databricks Course?**
+- The pre-requisites for Databricks course include the basic understanding of Computer Programming Languages e.g. Python, Scala. 
+- Fundamentals of Data Analysis practiced over any of the data analysis tools like R will be a plus.
+- Spark Concepts (RDD, Transformations, Actions, Join Operation, File Formats, Read/Write to AWS S3, partition)
+- Azure/AWS (S3, Redshift, Azure Blob Storage, Azure Data Lake Storage, Azure SQL Data warehouse)
+Hadoop/Hive
+- Optional: (Airflow, Docker, Datawarehouse concepts)
+- However, you will be provided with complimentary study material for “Basics of Bigdata” as a self-paced course once you enroll for the course.
+
+## **Who should go for this Databricks course**
+
+Databricks certification course is good fit for the below Professionals:
+- Programmers, Developers, Technical Leads, Architects
+- Developers aspiring to be a ‘Machine Learning Engineer'
+- Analytics Managers who are leading a team of analysts
+- Business Analysts who want to understand Machine Learning (ML) Techniques
+- Data Scientists/Data Analysts who want to gain expertise in Predictive Analytics
+- 'Python' professionals who want to design automatic predictive models
+
+
 
 
 
 
 ## **Course Curriculum**
 
-     Duration     : 6 days 
-     Description  : Hive Basics
-     Objective    : Basic understanding of Hive
+     Duration     : 5 days 
+     Description  : Databricks Basics
+     Objective    : Basic understanding of Databricks
      Pre-Requisite: Knowledge of distributed applications(Hadoop),Knowledge of RDBMS,Familiarity with linux system and 
                     linux commands
-     Training     : WebEx 
+     Training     : Zoom Meeting 
      Methodology
      Level        : Beginner
 
