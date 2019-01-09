@@ -15,7 +15,7 @@ Hadoop/Hive
 
 |    Day        |Topics|	Duration|
 |---|----|---|
-| Day 1	 |  Introduction to Databricks                         |   2 hrs|
+| Day_1	 |  Introduction to Databricks                         |   2 hrs|
 |       |   Databricks login:                                 |        |
 |       |   1. Sign up for Azure free Trial                   |        |
 |       |   2.Create an Azure Databricks workspace            |        |
