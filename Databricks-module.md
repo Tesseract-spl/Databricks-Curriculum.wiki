@@ -5,44 +5,17 @@ Azure Databricks is an Apache Spark-based analytics platform optimized for the M
 Databricks is integrated with Azure to provide one-click setup, streamlined workflows, and an interactive workspace that enables collaboration between data scientists, data engineers, and business analysts.
 
 ## **What are the prerequisites for this Databricks Course?**
-- The pre-requisites for Databricks course include the basic understanding of Computer Programming Languages e.g. Python, Scala. 
-- Fundamentals of Data Analysis practiced over any of the data analysis tools like R will be a plus.
+- The pre-requisites for Databricks course include the basic understanding of Computer Programming Languages e.g. Python 
 - Spark Concepts (RDD, Transformations, Actions, Join Operation, File Formats, Read/Write to AWS S3, partition)
 - Azure/AWS (S3, Redshift, Azure Blob Storage, Azure Data Lake Storage, Azure SQL Data warehouse)
 Hadoop/Hive
 - Optional: (Airflow, Docker, Datawarehouse concepts)
-- However, you will be provided with complimentary study material for “Basics of Bigdata” as a self-paced course once you enroll for the course.
-
-## **Who should go for this Databricks course**
-
-Databricks certification course is good fit for the below Professionals:
-- Programmers, Developers, Technical Leads, Architects
-- Developers aspiring to be a ‘Machine Learning Engineer'
-- Analytics Managers who are leading a team of analysts
-- Business Analysts who want to understand Machine Learning (ML) Techniques
-- Data Scientists/Data Analysts who want to gain expertise in Predictive Analytics
-- 'Python' professionals who want to design automatic predictive models
-
-
-
-
-
 
 ## **Course Curriculum**
 
-     Duration     : 5 days 
-     Description  : Databricks Basics
-     Objective    : Basic understanding of Databricks
-     Pre-Requisite: Knowledge of distributed applications(Hadoop),Knowledge of RDBMS,Familiarity with linux system and 
-                    linux commands
-     Training     : Zoom Meeting 
-     Methodology
-     Level        : Beginner
-
-
-|Day | Topics|	Duration|
+|    Day     |Topics   |	Duration|
 |---|----|---|
-|Day 1	|  Introduction to Databricks                         |   2 hrs|
+| Day 1	 |  Introduction to Databricks                         |   2 hrs|
 |       |   Databricks login:                                 |        |
 |       |   1. Sign up for Azure free Trial                   |        |
 |       |   2.Create an Azure Databricks workspace            |        |
@@ -75,7 +48,7 @@ Databricks certification course is good fit for the below Professionals:
 |      |   Assignment-3 : Set the user specific access to Cluster creation  |        |
 |      |   Assignment-4 : Set cluster Autoscaling   |        |
 |      |   Assignment-5 : Set Spark configuration to cluster    |        |
-|Day 3	| Workspace:                                          |   2 hrs|
+|Day 3	| Workspace:                                          |   2.5 hrs|
 |       |   1. Folders                   |        |
 |       |   2. Object          |        |
 |       |   3. Search the Workspace            |        | 
@@ -98,7 +71,7 @@ Databricks certification course is good fit for the below Professionals:
 |       |       |                   |
 |       |   Assignment-1 : Write sample code to read given  file      |        | 
 |       |   Assignment-2 : Write code to Update/delete the given file data  |        |
-|Day 5	| Databases & Tables:                                          |   2 hrs|
+|Day 5	| Databases & Tables:                                          |   2.5 hrs|
 |       |   1. View databases and tables               |        |
 |       |   2. Create a table      |        |
 |       |   3. Access a table            |        | 
