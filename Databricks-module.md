@@ -76,6 +76,18 @@ Learners, at the end of this training will learn to access, handle, manipulate a
 |       |       |                   |
 |       |   Assignment-1 : Write sample code to read given  file      |        | 
 |       |   Assignment-2 : Write code to Update/delete the given file data  |        |
+|Day 5	| Databases & Tables:                                          |   2 hrs|
+|       |   1. View databases and tables               |        |
+|       |   2. Create a table      |        |
+|       |   3. Access a table            |        | 
+|       |   4. Update a table               |        | 
+|       |   5. Delete a table |        | 
+|       |   6. Managed and unmanaged tables               |        | 
+|       |   7. Partitioned tables              |        | 
+|       |   8. Table access control               |        | 
+|       |       |                   |
+|       |   Assignment-1 : Create test Database and table for provided file      |        | 
+|       |   Assignment-2 : Update/Delete table   |        |
 
 
 
