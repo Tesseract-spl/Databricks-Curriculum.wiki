@@ -13,7 +13,7 @@ Hadoop/Hive
 
 ## **Course Curriculum**
 
-|    Day     |Topics   |	Duration|
+|    Day        |Topics|	Duration|
 |---|----|---|
 | Day 1	 |  Introduction to Databricks                         |   2 hrs|
 |       |   Databricks login:                                 |        |
